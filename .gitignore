@@ -1,0 +1,6 @@
+# Binaires générés par Compiler.bat
+*.exe
+*.pdb
+*.obj
+bin/
+obj/

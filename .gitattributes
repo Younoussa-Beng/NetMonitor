@@ -1,0 +1,6 @@
+# Les fichiers Windows gardent leurs fins de ligne CRLF au checkout et dans "Download ZIP"
+*.bat  text eol=crlf
+*.cs   text eol=crlf
+*.md   text eol=lf
+*.ico  binary
+*.png  binary
